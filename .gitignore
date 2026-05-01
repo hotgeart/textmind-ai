@@ -1,0 +1,25 @@
+# Build artifacts
+*.crx
+*.zip
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if you add tooling later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Local secrets
+.env
+.env.local

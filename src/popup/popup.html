@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>TextMind AI</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>TextMind AI</h1>
+    <p class="subtitle">Correction locale via Gemini Nano</p>
+
+    <section class="status">
+      <div class="row">
+        <span class="label">Modèle IA</span>
+        <span class="value" data-api="model">…</span>
+      </div>
+      <div class="progress" hidden>
+        <div class="bar"><div class="fill"></div></div>
+        <span class="progress-label">Téléchargement du modèle…</span>
+      </div>
+    </section>
+
+    <section class="hint">
+      <p>Cliquez dans n'importe quelle zone de texte, puis utilisez les boutons flottants <strong>Corriger</strong> ou <strong>Reformuler</strong>.</p>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  width: 280px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f0f10;
+  color: #f3f4f6;
+  font-size: 13px;
+}
+.card { padding: 14px 16px; }
+h1 {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.subtitle {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+.status {
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: #1c1c1f;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.label { color: #d1d5db; font-weight: 500; }
+.value {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #2a2a2e;
+  color: #d1d5db;
+}
+.value[data-state="available"] { background: #14532d; color: #86efac; }
+.value[data-state="downloadable"], .value[data-state="downloading"] { background: #4a3a00; color: #fcd34d; }
+.value[data-state="unavailable"], .value[data-state="unsupported"], .value[data-state="error"] { background: #4c1d24; color: #fca5a5; }
+.progress { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.bar { width: 100%; height: 4px; background: #2a2a2e; border-radius: 999px; overflow: hidden; }
+.fill { width: 0%; height: 100%; background: #4f46e5; transition: width 0.2s; }
+.progress-label { font-size: 11px; color: #9ca3af; }
+.hint {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #9ca3af;
+  line-height: 1.5;
+}

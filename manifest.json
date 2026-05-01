@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "TextMind AI",
+  "version": "0.3.0",
+  "description": "Corrige et reformule le texte via clic droit. 100% local via Gemini Nano (Chrome Built-in AI).",
+  "minimum_chrome_version": "138",
+
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "TextMind AI"
+  },
+
+  "permissions": ["storage", "contextMenus", "scripting"]
+}
